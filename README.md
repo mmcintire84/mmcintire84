@@ -29,7 +29,7 @@ Recently completed: the Linux Foundation's course on secure AI/ML-driven softwar
 
 ## Background
 
-- Retired Marine Corps Gunnery Sergeant with 18+ years of service
+- Retired Marine Corps Gunnery Sergeant
 - Former delivery and program leader at Booz Allen Hamilton
 - PMP, Prosci Change Practitioner, Lean Six Sigma Green Belt
 - Certified Professional Life Coach
